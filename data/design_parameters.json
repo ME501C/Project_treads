@@ -1,0 +1,29 @@
+{
+  "P_prime": 500,
+  "safety_factor": 4,
+  "actual_load": 125,
+  "L": 25,
+  "b_default": 4,
+  "b_variations": [
+    3,
+    4,
+    6
+  ],
+  "delta_max": 0.75,
+  "bridge_span": 60,
+  "bridge_span_inches": 720,
+  "weight_limit_per_inch": 2,
+  "penalty_rate": 0.5,
+  "processing_cost_factors": [
+    0,
+    0.2,
+    0.5,
+    1
+  ],
+  "hollow_box_cost_factors": [
+    0.5,
+    1,
+    2,
+    3
+  ]
+}
